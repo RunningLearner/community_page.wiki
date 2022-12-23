@@ -1,5 +1,5 @@
 # 👨🏼‍💻 develop log
-## ERROR_LOG
+### ERROR_LOG
 - 
-## NEW_FEAT
+### NEW_FEAT
 - 
